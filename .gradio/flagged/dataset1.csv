@@ -1,0 +1,8 @@
+Lokasi Pantau,Tinggi Muka Air / TMA (meter),Curah Hujan 1 Jam (mm),Akumulasi Hujan 6 Jam (mm),Laju Kenaikan Air (m/jam),Kondisi Tanah Hulu,Status Jaringan Seluler,Keputusan Akhir Sistem (Fusi Hybrid),Rincian Penalaran (Aturan vs ML),Tindakan & Kanal Peringatan Otomatis,Penjelasan AI (Kontribusi Fitur SHAP),timestamp
+Wilayah B - Cisarua (Hulu),2.85,77,225,0.51,Jenuh,Lemah / Mati Listrik,"🟠 SIAGA ORANYE
+(Waktu proses: 7.16 ms)","• Aturan Pakar: SIAGA KUNING (R2)
+• Prediksi ML: SIAGA ORANYE (72.0%)",Aturan R5 Aktif: Notifikasi & peta risiko dikirim ke Dashboard Petugas BPBD.,"• TMA: -0.1240
+• hujan_1jam: +0.0183
+• hujan_6jam: +0.1633
+• laju_TMA: +0.1780
+• tanah_jenuh: +0.0338",2026-12-04 14:48:01.090505
