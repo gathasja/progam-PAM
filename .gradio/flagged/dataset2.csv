@@ -1,0 +1,8 @@
+Lokasi Pantau,Tinggi Muka Air / TMA (meter),Curah Hujan 1 Jam (mm),Akumulasi Hujan 6 Jam (mm),Laju Kenaikan Air (m/jam),Kondisi Tanah Hulu,Status Jaringan Seluler,Keputusan Akhir Sistem (Fusi Hybrid),Rincian Penalaran (Aturan vs Machine Learning),Tindakan & Kanal Peringatan Otomatis,Penjelasan AI (Kontribusi Fitur SHAP),timestamp
+Wilayah A - Kampung Melayu (Hilir),3.85,88,260,0.45,Jenuh,Normal (Ada),"🔴 BAHAYA
+(Waktu proses: 190.76 ms)","• Aturan Pakar: BAHAYA (R4)
+• Prediksi ML: BAHAYA (100.0%)",Aturan R6 Aktif: Mengirim SMS/Notifikasi Aplikasi darurat ke warga & membunyikan SIRENE + Dashboard BPBD. Estimasi luapan: 45–60 menit.,"• TMA: +0.1594
+• hujan_1jam: +0.0149
+• hujan_6jam: +0.1633
+• laju_TMA: +0.1780
+• tanah_jenuh: +0.0338",2026-12-05 18:27:05.901582
