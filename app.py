@@ -122,12 +122,12 @@ demo = gr.Interface(
     ],
     outputs=[
         gr.Textbox(label="Keputusan Akhir Sistem (Fusi Hybrid)"),
-        gr.Textbox(label="Rincian Penalaran (Aturan vs ML)"),
+        gr.Textbox(label="Rincian Penalaran (Aturan vs Machine Learning)"),
         gr.Textbox(label="Tindakan & Kanal Peringatan Otomatis"),
         gr.Textbox(label="Penjelasan AI (Kontribusi Fitur SHAP)")
     ],
-    title="Sistem Deteksi Dini Banjir Berbasis Hybrid AI (Kelompok 3)",
-    description="Simulasi Interaktif Projek Akhir Matakuliah Kecerdasan Artifisial – UKDW"
+    title="Sistem Deteksi Dini Bencana Banjir Berbasis Hybrid AI (Kelompok 3)",
+    description="Simulasi Interaktif Projek Akhir Matakuliah Kecerdasan Artifisial"
 )
 
 if __name__ == "__main__":
