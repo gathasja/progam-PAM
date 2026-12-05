@@ -48,6 +48,13 @@ model = RandomForestClassifier(n_estimators=100, random_state=42).fit(X, y)
 explainer = shap.TreeExplainer(model)
 
 def prediksi_banjir(wilayah, tma, h1, h6, laju, tanah_str, sinyal_str):
+    # taruh di awal fungsi prediksi_banjir
+    TMA_MIN, TMA_MAX = 0.0, 6.0   # rentang_valid sensor; sesuaikan dan beri alasannya di laporan
+    if not (TMA_MIN <= tma <= TMA_MAX):
+        return ("⚠️ DATA SENSOR TIDAK VALID",
+                f"TMA {tma} m di luar rentang valid ({TMA_MIN}-{TMA_MAX} m), data dibuang.",
+                "Tidak ada peringatan dikirim; sensor ditandai bermasalah.",
+                "-")
     start = time.time()
     tanah = 1 if tanah_str == "Jenuh" else 0
     input_df = pd.DataFrame([[tma, h1, h6, laju, tanah]], columns=X.columns)
@@ -113,7 +120,7 @@ demo = gr.Interface(
     fn=prediksi_banjir,
     inputs=[
         gr.Dropdown(["Wilayah A - Kampung Melayu (Hilir)", "Wilayah B - Cisarua (Hulu)"], label="Lokasi Pantau", value="Wilayah A - Kampung Melayu (Hilir)"),
-        gr.Slider(1.0, 4.5, value=3.85, step=0.05, label="Tinggi Muka Air / TMA (meter)"),
+        gr.Slider(1.0, 15.0, value=3.85, step=0.05, label="Tinggi Muka Air / TMA (meter)"),
         gr.Slider(0, 120, value=88, step=1, label="Curah Hujan 1 Jam (mm)"),
         gr.Slider(0, 300, value=260, step=5, label="Akumulasi Hujan 6 Jam (mm)"),
         gr.Slider(0.0, 0.8, value=0.45, step=0.01, label="Laju Kenaikan Air (m/jam)"),
